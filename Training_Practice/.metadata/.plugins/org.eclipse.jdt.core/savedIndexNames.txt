@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+/Users/apple/eclipse-workspace/Training_Practice/.metadata/.plugins/org.eclipse.jdt.core
+1865797976.index
+3924641642.index
+2085970506.index
